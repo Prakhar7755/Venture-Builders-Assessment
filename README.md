@@ -30,7 +30,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 DummyJSON provides demo credentials; the login screen is prefilled for convenience:
 
 - Username: `kminchelle`
-- Password: `0lelplR`
+- Password: `123456`
 
 ## Tech Notes
 
